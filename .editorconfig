@@ -1,0 +1,22 @@
+root = true
+
+[*]
+indent_style = space
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+
+[*.cs]
+indent_size = 4
+csharp_style_namespace_declarations = file_scoped:warning
+dotnet_sort_system_directives_first = true
+
+[*.{json,yml,yaml,csproj,props}]
+indent_size = 2
+
+# Tests read better as sentences, and xUnit has no SynchronizationContext to capture.
+[tests/**.cs]
+dotnet_diagnostic.CA1707.severity = none
+dotnet_diagnostic.CA2007.severity = none
+# Test tool hosts are discovered as instance methods even when they hold no state.
+dotnet_diagnostic.CA1822.severity = none

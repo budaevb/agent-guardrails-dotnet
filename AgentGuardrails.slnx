@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/CommerceSupport.Cli/CommerceSupport.Cli.csproj" />
+    <Project Path="samples/CommerceSupport.McpServer/CommerceSupport.McpServer.csproj" />
+    <Project Path="samples/CommerceSupport/CommerceSupport.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AgentGuardrails.Claude/AgentGuardrails.Claude.csproj" />
+    <Project Path="src/AgentGuardrails.Mcp/AgentGuardrails.Mcp.csproj" />
+    <Project Path="src/AgentGuardrails/AgentGuardrails.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgentGuardrails.Tests/AgentGuardrails.Tests.csproj" />
+  </Folder>
+</Solution>

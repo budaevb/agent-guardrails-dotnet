@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "commerce-support": {
+      "command": "dotnet",
+      "args": ["run", "--project", "samples/CommerceSupport.McpServer", "--no-launch-profile"],
+      "env": { "COMMERCE_CUSTOMER": "maria@example.com" }
+    }
+  }
+}
